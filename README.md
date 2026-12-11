@@ -181,6 +181,4 @@ Do not upload private, licensed, or sensitive datasets. If a model artifact is t
 
 ## Author
 
-**YOUR NAME**
-
-Update this section with your name and relevant profile links.
+**Divyanshi Sharma**
